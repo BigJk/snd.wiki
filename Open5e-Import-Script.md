@@ -25,12 +25,12 @@ merge := func(a, b) {
                 a[k] = v;
             } else if len(a[k]) > 0 && len(v) > 0 {
                 if !is_complex(a[k][0]) && !is_complex(v) {
-					return
+			return
                 }
               
                 if !is_complex(a[k][0]) && is_complex(v) {
                 	a[k] = v;
-					return
+			return
                 }
               	
                 for el in v {
