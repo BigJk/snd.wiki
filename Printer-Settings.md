@@ -1,8 +1,10 @@
 ## [Zjiang ZJ-5890K Thermal Printer](http://www.zjiang.com/en/init.php/product/index?id=29)
 * **Printer Width:** 384
-* **Explicit Initialization:** Off
+* **Explicit Initialization:** Off (or On when Direct USB Printing is used)
 * **Force Standard Mode:** Off
 * **Cut After Printing:** Off
+
+* **Direct USB Endpoint**: 0416:5011:01
 
 ### Notes
 
@@ -13,3 +15,5 @@ A lot of cheap 58mm printers you will find on Amazon and other shops are rebrand
 * **Explicit Initialization:** On
 * **Force Standard Mode:** On
 * **Cut After Printing:** On / Off
+
+* **Direct USB Endpoint**: 0416:5011:03
