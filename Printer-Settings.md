@@ -3,8 +3,7 @@
 * **Explicit Initialization:** Off (or On when Direct USB Printing is used)
 * **Force Standard Mode:** Off
 * **Cut After Printing:** Off
-
-* **Direct USB Endpoint**: 0416:5011:01
+* **Direct USB Printing Endpoint**: 0416:5011:01
 
 ### Notes
 
@@ -15,5 +14,4 @@ A lot of cheap 58mm printers you will find on Amazon and other shops are rebrand
 * **Explicit Initialization:** On
 * **Force Standard Mode:** On
 * **Cut After Printing:** On / Off
-
-* **Direct USB Endpoint**: 0416:5011:03
+* **Direct USB Printing Endpoint**: 0416:5011:03
