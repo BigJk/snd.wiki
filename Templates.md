@@ -71,19 +71,9 @@ This is not the most basic example, but it shows how to integrate some CSS. Savi
 
 
 <dl>
-<style>
-hr.divider {
-  border: 2px solid black;
-}
-
-hr.std {
-  border: 1px solid black;
-}
-</style>
-
 <h1>Adamantine Armor</h1>
 Armor (medium or heavy) (uncommon)
-<hr class="divider">
+<hr>
 <B>Requires Attunement:</B> no<br />
 This suit of armor is reinforced with adamantine, one of the hardest substances in existence. While you're wearing it, any critical hit against you becomes a normal hit.
 </dl>
