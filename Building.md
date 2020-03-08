@@ -15,7 +15,7 @@ brew install git
 ```
 
 ## Installing golang
-Go to [https://golang.org/doc/install](https://golang.org/doc/install) for complete instructions. You can also use [this](https://github.com/udhos/update-golang) script to install and setup go faster.
+Go to [https://golang.org/doc/install](https://golang.org/doc/install) for complete instructions. You can also use [this](https://github.com/udhos/update-golang) script to install and setup ``go`` faster:
 
 ```
 git clone https://github.com/udhos/update-golang
