@@ -1,65 +1,83 @@
-### Linux
-This project is written in `go`, so you will need `go` installed on your system to compile `snd`.
+# Prerequisite
 
-#### Installing golang
-Go to [https://golang.org/doc/install](https://golang.org/doc/install) for complete instructions, but the following will probably work:
+To build this Project you will need `git`, `go` (>= 1.13) and if you want to build the frontend `node` and `npm`.
 
-Download the Linux tarball
-```
-cd ~/Downloads
-wget -c https://dl.google.com/go/go1.13.8.linux-amd64.tar.gz
-```
+# Linux & MacOSX
 
-Extract it into `/usr/local` (Note: this will put `go` files in `/usr/local/go/`, not `/usr/local/bin/go`. Apparently that is how `go` is expecting to be.)
+## Git
+
+Make sure you have ``git`` installed or install it via your favorite packet manager.
 
 ```
-sudo tar -C /usr/local -xvzf go1.13.8.linux-amd64.tar.gz
+sudo apt-get install git
+brew install git
+...
 ```
 
-Now setup your Go workspace by creating a directory `~/go` which is the root of your workspace. The workspace is made of three directories namely:
-- `bin` which will contain Go executable binaries.
-- `src` which will store your source files and
-- `pkg` which will store package objects.
+## Installing golang
+Go to [https://golang.org/doc/install](https://golang.org/doc/install) for complete instructions. You can also use [this](https://github.com/udhos/update-golang) script to install and setup go faster.
 
 ```
-mkdir -p ~/go/{bin,src,pkg}
+git clone https://github.com/udhos/update-golang
+cd update-golang
+sudo ./update-golang.sh
 ```
 
-Now we add `/usr/local/go/bin` to PATH (here we're doing a local user installation):
-```
-echo 'export  PATH=$PATH:/usr/local/go/bin' >> ~/.profile
-```
+after installation check if the ``go`` command is available from your commandline.
 
-(You might need to `source ~/.profile` if you're about to use `go` in the same terminal window you have running right now.)
-
-##### Installing `snd`
+## Installing `snd`
 
 Decide where you want your source files to be (I put mine in `~/src`) and `cd` there. Then
 ```
 git clone https://github.com/BigJk/snd
 ```
 
-Download all the dependencies for `snd`:
+**Download all the dependencies for `snd`:**
 ```
 go mod tidy
 go mod download
 ```
 
-Download the frontend:
+**Build `snd`:**
+```
+cd ./cmd
+go build -o ../snd -tags="%YOUR_BUILD_TAGS%"
+cd ../
+```
+
+``%YOUR_BUILD_TAGS%`` should be a space separated list of optional features you want to enable.
+- ``ELECTRON``: Launch a dedicated window for the frontend
+- ``LIBUSB``: Enable direct usb printing via ``libusb-1.0``
+  - Requires ``libusb-1.0`` to be installed (``sudo apt-get install libusb-1.0-0-dev`` / ``brew install libusb``)
+
+**Start `snd`:**
+```
+./snd
+```
+
+The web interface is at [http://localhost:7123](http://localhost:7123). Don't worry if you are greeted with a `not found` message. You still need to setup the frontend.
+
+## Frontend
+
+You can either download a pre-build version (that may be a bit behind) or build it yourself.
+
+**1. Pre-Build:**
 
 go to [http://snd.ftp.sh:2015/frontend-only](http://snd.ftp.sh:2015/frontend-only) and download the latest version.
 
 Then `cd` to your `snd` folder, and do extract the file there.
 
-Now to run the `snd` server, just do
+**2. Build it yourself:**
+
+make sure ``node`` and ``npm`` are installed. Instructions can be found [here](https://nodejs.org/en/download/package-manager/).
+
 ```
-cd ~/src/snd/
-go run cmd/headless/main.go
+cd ./frontend
+npm i
+npm run build
 ```
 
-and the web interface is at [http://localhost:7123](http://localhost:7123).
+If the frontend was successfully build the ``not found`` should be gone after a browser reload.
 
-### Windows
-(Instructions will be added here soon)
-### macOS
+# Windows
 (Instructions will be added here soon)
