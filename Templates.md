@@ -13,7 +13,7 @@ Holds basic information for the template, like a name and description, shown in 
 The definition of the printout, written in HTML/CSS and rendered to a printable image by webkit.
 
 #### List Template
--
+The list template is used to define the information shown in the list-view for the entries. The same template engine, as for the detailed entries, is used.
 
 #### Data Skeleton
 Holds the actual data of an entry. The data is enveloped in a [json](https://en.wikipedia.org/wiki/JSON) to make it universally readable by SnD. Json are text only and can be edited in any text
