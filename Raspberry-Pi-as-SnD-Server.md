@@ -1,3 +1,5 @@
+# Attention: Outdated!
+
 ## Using a Raspberry Pi as SnD Server with attached printer
 There are two main reasons why you might want to connect the printer to a
 Raspberry Pi.
