@@ -15,3 +15,13 @@ A lot of cheap 58mm printers you will find on Amazon and other shops are rebrand
 * **Force Standard Mode:** On
 * **Cut After Printing:** On / Off
 * **Direct USB Printing Endpoint**: 0416:5011:03
+
+## Metaspace T-1
+* **Printer Width:** 512
+* **Printer Type:** Serial
+* **Endpoint**: COM3:57600_N81
+  * On Windows: COM3 needs to be changed to the COM port that the printer is registered
+  * On Unix: COM3 should be replaced with /dev/cu.XXXXXX or something similar of the device
+* **Explicit Initialization:** On
+* **Force Standard Mode:** On
+* **Cut After Printing:** On / Off
