@@ -1,6 +1,6 @@
 # Prerequisite
 
-To build this Project you will need `git`, `go` (>= 1.13) and if you want to build the frontend `node` and `npm`.
+To build this Project you will need `git`, `go` (>= 1.18) and if you want to build the frontend `node` and `npm`.
 
 # Linux & MacOSX
 
