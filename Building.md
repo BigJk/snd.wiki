@@ -34,7 +34,6 @@ git clone https://github.com/BigJk/snd
 
 **Download all the dependencies for `snd`:**
 ```
-go mod tidy
 go mod download
 ```
 
@@ -63,9 +62,7 @@ You can either download a pre-build version (that may be a bit behind) or build 
 
 **1. Pre-Build:**
 
-go to [http://snd.ftp.sh:2015/frontend-only](http://snd.ftp.sh:2015/frontend-only) and download the latest version.
-
-Then `cd` to your `snd` folder, and do extract the file there.
+Unavailable at the moment
 
 **2. Build it yourself:**
 
