@@ -63,7 +63,7 @@ You can either download a pre-build version (that may be a bit behind) or build 
 
 **1. Pre-Build:**
 
-Unavailable at the moment
+https://github.com/BigJk/snd/releases and check the latest frontend download
 
 **2. Build it yourself:**
 
