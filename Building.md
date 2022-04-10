@@ -30,6 +30,7 @@ after installation check if the ``go`` command is available from your commandlin
 Decide where you want your source files to be (I put mine in `~/src`) and `cd` there. Then
 ```
 git clone https://github.com/BigJk/snd
+cd ./snd
 ```
 
 **Download all the dependencies for `snd`:**
