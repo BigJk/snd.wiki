@@ -49,6 +49,7 @@ cd ../
 - ``ELECTRON``: Launch a dedicated window for the frontend
 - ``LIBUSB``: Enable direct usb printing via ``libusb-1.0``
   - Requires ``libusb-1.0`` to be installed (``sudo apt-get install libusb-1.0-0-dev`` / ``brew install libusb``)
+  - For windows check: https://github.com/google/gousb/issues/100
 
 **Start `snd`:**
 ```
