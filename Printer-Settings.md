@@ -19,9 +19,10 @@ A lot of cheap 58mm printers you will find on Amazon and other shops are rebrand
 ## Metaspace T-1
 * **Printer Width:** 504
 * **Printer Type:** Serial
-* **Endpoint**: COM3:57600_N81
-  * On Windows: COM3 needs to be changed to the COM port that the printer is registered
-  * On Unix: COM3 should be replaced with /dev/cu.XXXXXX or something similar of the device
+* **Endpoint**: ``COM3:57600_N81_2``
+  * On Windows: ``COM3`` needs to be changed to the COM port that the printer is registered
+  * On Unix: ``COM3`` should be replaced with ``/dev/tty.XXXXXX`` or something similar of the device
+  * **Warning:** Old serial printer tend to have small buffer. The ``_2`` indicates that a wait of 2 seconds will occur before each data chunk will be sent to the printer. If the printer doesn't finish printing try to increase this value! It seems on Windows a 0 works but on Unix systems a 2 second delay is needed.
 * **Explicit Initialization:** On
 * **Force Standard Mode:** On
 * **Cut After Printing:** On / Off
