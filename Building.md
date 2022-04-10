@@ -34,7 +34,7 @@ git clone https://github.com/BigJk/snd
 
 **Download all the dependencies for `snd`:**
 ```
-go mod download
+go mod tidy
 ```
 
 **Build `snd`:**
