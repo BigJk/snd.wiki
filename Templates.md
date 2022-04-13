@@ -1,79 +1,209 @@
-# A template defines the layout for all entries of the same group (ie Weapons)
+# Templates
 
-## Structure
-A template is written in basic HTML/CSS. `<html>` and `<body>` tags can be omitted.<br />
-To put in dynamic SnD uses [Nunjuks](https://mozilla.github.io/nunjucks/), a templating engine.<br />
-To create or edit a template, go to the webfrontend and take a look at the Templates section.
-When a template is created or opened there are four pages to it. **Information**, **Print Template**, **List Template** and **Data Skeleton**.<br />
+A template defines the look of a print-out and contains entries that can be printed.
+Templates are 'designed' in HTML and CSS and the data is inserted via a templating
+engine called [Nunjuks](https://mozilla.github.io/nunjucks/).
 
-#### Information
-Holds basic information for the template, like a name and description, shown in the template list.
+Using HTML and CSS makes it possible to use all the nice and convenient layout and style
+options that they have to offer and even include any common framework you might need 
+(e.g. Fontawesome for Icons). This can greatly speedup the template creation process.
 
-#### Print Templates
-The definition of the printout, written in HTML/CSS and rendered to a printable image by webkit.
+----
 
-#### List Template
-The list template is used to define the information shown in the list-view for the entries. The same template engine, as for the detailed entries, is used.
+## Learning
 
-#### Data Skeleton
-Holds the actual data of an entry. The data is enveloped in a [json](https://en.wikipedia.org/wiki/JSON) to make it universally readable by SnD. Json are text only and can be edited in any text
-editor. There are lots of tools and validators easily available online.
+If you are new to HTML, CSS and the likes a good starting point might be:
 
-## Examples
-Since some data is needed before it can be printed, there is an [import script](https://github.com/BigJk/snd/wiki/Open5e-Import-Script) to get the data of open5e imported into SnD. For this tutorial some data is manually created. Starting with the base information. Goto **Templates->Create New**. First enter the Name and optionally a description. Then switch over to **Data Skeleton**. The structure of the skeleton is like this:
+- HTML: [HTML Introduction](https://www.w3schools.com/html/html_intro.asp)
+- CSS: [Getting started with CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Getting_started)
+- Nunjucks: [Templating](https://mozilla.github.io/nunjucks/templating.html)
 
+----
+
+In the following section a brief introduction to the tabs found in the template
+creation will be given:
+
+
+# Basic Information
+
+Here basic information for the template, like a name and description that will be shown in
+the template list are set.
+
+### Author & Slug
+
+It's important to know that templates will be identified by author and slug. Both are allowed
+to contain alphanumeric (``a-z A-Z 0-9``) and the ``-`` character. You can think about the slug as a simplified 
+name that is used for identification instead of looking nice to display.
+
+**Example:** If you want a template containing Magic Items you might set the name to ``Magic Items``,
+the Author to ``YourUsername`` and the slug to ``magic-items``.
+
+With the help of author and slug it is easier to share templates and update them when importing.
+
+----
+
+# Images
+
+It is possible to attach images to a template. Imagine you want to add a border to your template.
+Here is the right place to add these images. If you added an image it is possible to access it
+in a template via the ``images`` variable.
+
+### Example
+
+```html
+<img src="{{ images['your_image.png'] }}" alt="">
 ```
+
+----
+
+# Data Sources
+
+Data sources are collection of entries (data) that can be linked to templates.
+An example would be a list of Monsters or Magic Items. Any data source that you want to link
+to this template can be selected here.
+
+----
+
+# Skeleton Data
+
+The skeleton data is like an example entry that is used for template editing and entry creation.
+It is encoded as [json](https://en.wikipedia.org/wiki/JSON). Depending on the type and value of a
+property a different input will be shown in the entry creation and editing.
+
+### — Type: Text
+
+If a property is a text like the ``description`` in the following example a normal text input
+will be shown.
+
+```json
 {
-  ATTRIBUTE_NAME: ATTRIBUTE_VALUE
+  "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam"
 }
 ```
-This would be the simplest json possible. A base structure for magic items would look something like this:
 
-```
+### — Type: Number 
+
+If a property is a number like the ``hp`` in the following example a number input will be shown.
+
+```json
 {
-  "requires_attunement": "",
-  "document_slug": "",
-  "document_title": "",
-  "slug": "",
-  "name": "",
-  "type": "",
-  "desc": "",
-  "rarity": ""
+  "hp": 120
 }
 ```
-Of course this is highly customizable. When the skeleton is created, hit **Save**.
-The new template is shown and can be opened by clicking **Open Template**. By clicking **New Entry**, a new item for that template can be entered. The dialogue showing all the options previously
-defined in the data skeleton.<br />
 
-The next step is to create a layout to print. Click **Edit Template** and open **Print Template**.<br />
-This is basic HTML/CSS, with dynamic values provided by Nunjuks out of the data skeleton.
-```
-<style>
-/* Divider Name / Stats */
-hr.divider {
-  border: 2px solid black;
+### — Type: List
+
+If a property is a list (array) like the ``attacks`` in the following example it will be possible
+to create and remove list items with editable ``name`` and ``damage`` values.
+
+```json
+{
+  "attacks": [
+    {
+      "name": "Bite",
+      "damage": 20
+    }
+  ]
 }
-
-/* Divider standard */
-hr.std {
-  border: 1px solid black;
-}
-</style>
-
-<h1>{{it.name}}</h1>
-{{it.type}} ({{it.rarity}})
-<hr class="divider">
-<B>Requires Attunement:</B> {{it.requires_attunement}}<br />
-{{it.desc}}
 ```
 
-This is not the most basic example, but it shows how to integrate some CSS. Saving this template end selecting the created item will show a preview on the right side. This should look something like this:
+List of basic types will also work.
 
+```json
+{
+  "attacks": [ "Bite", "Slash" ]
+}
+```
 
-<dl>
-<h1>Adamantine Armor</h1>
-Armor (medium or heavy) (uncommon)
-<hr>
-<B>Requires Attunement:</B> no<br />
-This suit of armor is reinforced with adamantine, one of the hardest substances in existence. While you're wearing it, any critical hit against you becomes a normal hit.
-</dl>
+### — Type: Image
+
+If any text property contains the text ``!IMAGE`` like the ``icon`` property in the following
+example a image input will be shown.
+
+```json
+{
+  "icon": "!IMAGE"
+}
+```
+
+To use it as an image in your template:
+
+```html
+<img src="{{ it.icon }}" alt="">
+```
+
+### Full Example
+
+A skeleton for a weapon could be the following:
+
+```json
+{
+  "category": "Martial Melee Weapons",
+  "cost": "10 gp",
+  "damage_dice": "1d8",
+  "damage_type": "slashing",
+  "name": "Battleaxe",
+  "properties": [
+    "versatile (1d10)"
+  ],
+  "weight": "4 lb."
+}
+```
+
+### Merge Utilities
+
+If you edit a template and the template has data sources attached to them, you can use the merge
+utilities to quickly generate a skeleton data. Let's imagine you imported a data source containing
+monsters and don't want to define the skeleton yourself. You can just use the **Merge All** button
+and Sales & Dungeons will try to produce an optimal skeleton data from the entries, so you can focus
+on building a cool template!
+
+----
+
+# Templates
+
+A template contains two nunjucks templates. One that defines how the print-out should look, which is
+called the **Print Template** and one called **List Template** that defines additional information that should
+be shown under each entry in the template entry list.
+
+## Hotkeys
+
+In the template editors following hotkeys are available:
+
+- ``Ctrl+Space``: Open Hint
+- ``Ctrl+G``: Open Snippets
+
+## Variables
+
+You will be able to access the data of the data skeleton or the selected entry in the template.
+To access the data by using the nunjucks variable syntax. Let's imagine you have the following 
+data skeleton or selected entry data:
+
+```json
+{
+  "name": "Cool Name"
+}
+```
+
+To access the name property in the nunjucks html template you just need to write
+
+```html
+<span>Name: {{ it.name }}</span>
+```
+
+## Additional Variables
+
+### Printer Settings
+
+The printer settings you set are also available in the template under the ``settings`` variable.
+Using the ``settings.printerWidth`` setting is especially useful to change your design depending
+on the size of the printer. Most printer will either have a 58mm or 80mm print area, so it's wise
+to adopt your template to both sizes.
+
+### Images
+
+Any image that you saved inside your template will be available under the ``images`` variable.
+
+```html
+<img src="{{ images['your_image.png'] }}" alt="">
+```
