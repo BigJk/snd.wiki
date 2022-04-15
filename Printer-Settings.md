@@ -1,4 +1,7 @@
 ## [Zjiang ZJ-5890K Thermal Printer](http://www.zjiang.com/en/init.php/product/index?id=29)
+
+<img src="https://i.ebayimg.com/images/g/TCgAAOSwf9RcpFRR/s-l400.jpg" width="200">
+
 * **Printer Width:** 384
 * **Explicit Initialization:** Off (or On when Direct USB Printing is used)
 * **Force Standard Mode:** Off
@@ -10,6 +13,9 @@
 A lot of cheap 58mm printers you will find on Amazon and other shops are rebranded versions of this Printer. If your printer looks the same or is a generic 58mm printer try the above settings.
 
 ## [Zjiang ZJ-8330 Thermal Printer](http://www.zjiang.com/en/init.php/product/index?id=42)
+
+<img src="https://www.bdstall.com/asset/product-image/giant_65476.jpg" width="220">
+
 * **Printer Width:** 576
 * **Explicit Initialization:** On
 * **Force Standard Mode:** On
@@ -17,6 +23,9 @@ A lot of cheap 58mm printers you will find on Amazon and other shops are rebrand
 * **Direct USB Printing Endpoint**: 0416:5011:03
 
 ## Metapace T-1
+
+<img src="https://kassen.net/images/product_images/original_images/Metapace_T-3.jpg" width="220">
+
 * **Printer Width:** 504
 * **Printer Type:** Serial
 * **Endpoint**: ``COM3:57600_N81_2``
