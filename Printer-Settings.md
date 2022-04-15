@@ -16,7 +16,7 @@ A lot of cheap 58mm printers you will find on Amazon and other shops are rebrand
 * **Cut After Printing:** On / Off
 * **Direct USB Printing Endpoint**: 0416:5011:03
 
-## Metaspace T-1
+## Metapace T-1
 * **Printer Width:** 504
 * **Printer Type:** Serial
 * **Endpoint**: ``COM3:57600_N81_2``
