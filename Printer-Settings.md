@@ -35,3 +35,10 @@ A lot of cheap 58mm printers you will find on Amazon and other shops are rebrand
 * **Explicit Initialization:** On
 * **Force Standard Mode:** On
 * **Cut After Printing:** On / Off
+
+### Notes
+
+A cheap DE-9 RS232-to-USB and a DE-9 Null-Modem will be needed to connect this serial printer to your PC.
+- https://en.wikipedia.org/wiki/RS-232
+- https://en.wikipedia.org/wiki/Serial_cable
+- https://en.wikipedia.org/wiki/Null_modem
