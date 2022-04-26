@@ -45,3 +45,32 @@ A cheap **DE-9 RS232-to-USB**, **DB-25 to DE-9 Adapter** and **DE-9 Null-Modem**
 - https://en.wikipedia.org/wiki/RS-232
 - https://en.wikipedia.org/wiki/Serial_cable
 - https://en.wikipedia.org/wiki/Null_modem
+
+## [BIXOLON SRP-350plusIII](https://bixoloneu.com/product/srp-350plusiii/)
+
+<img src="https://bixolon.com/_upload/product/1562848974545471.png" width="220">
+
+- **Printer Width:** 504
+- **Printer Type:** Serial
+- **Endpoint**: ``COM3:57600_N81_0``
+  - On Windows: ``COM3`` needs to be changed to the COM port that the printer is registered, see **Notes**.
+- **Explicit Initialization:** On
+- **Force Standard Mode:** On
+- **Cut After Printing:** On / Off
+
+### Notes
+
+#### Windows
+1. Download ``Software_BXLVCOM4USB_Driver_V2.5.5_EN`` from https://bixolon.com/download_view.php?idx=23
+2. Install
+3. Attach Printer to PC
+4. Open the ``BIXOLON Virtual COM for USB Configuration Tool`` and assign the Printer a Port
+5. Use the ``Assigned Port`` in S&D
+
+#### Linux
+
+Not tested yet...
+
+#### Mac
+
+Not tested yet...
