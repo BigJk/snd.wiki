@@ -3,10 +3,13 @@
 <img src="https://i.ebayimg.com/images/g/TCgAAOSwf9RcpFRR/s-l400.jpg" width="200">
 
 * **Printer Width:** 384
+* **Printer Type:**
+  * **Raw USB Printing** Endpoint=``0416:5011:01``
+  * **Windows Direct** (Chinese driver needs to be installed!) Endpoint=``POS-58``
+  * **CUPS** on Mac, Linux
 * **Explicit Initialization:** Off (or On when Direct USB Printing is used)
 * **Force Standard Mode:** Off
 * **Cut After Printing:** Off
-* **Direct USB Printing Endpoint**: 0416:5011:01
 
 ### Notes
 
@@ -17,10 +20,13 @@ A lot of cheap 58mm printers you will find on Amazon and other shops are rebrand
 <img src="https://www.bdstall.com/asset/product-image/giant_65476.jpg" width="220">
 
 * **Printer Width:** 576
-* **Explicit Initialization:** On
+* **Printer Type:**
+  * **Raw USB Printing** Endpoint=``0416:5011:03``
+  * **Windows Direct** (Chinese driver needs to be installed!) Endpoint=``POS-80``
+  * **CUPS** on Mac, Linux
+* **Explicit Initialization:** Off (or On when Raw USB Printing is used)
 * **Force Standard Mode:** On
 * **Cut After Printing:** On / Off
-* **Direct USB Printing Endpoint**: 0416:5011:03
 
 ## Metapace T-1
 
@@ -50,13 +56,13 @@ A cheap **DE-9 RS232-to-USB**, **DB-25 to DE-9 Adapter** and **DE-9 Null-Modem**
 
 <img src="https://bixolon.com/_upload/product/1562848974545471.png" width="220">
 
-- **Printer Width:** 504
-- **Printer Type:** Serial
-- **Endpoint**: ``COM3:57600_N81_0``
-  - On Windows: ``COM3`` needs to be changed to the COM port that the printer is registered, see **Notes**.
-- **Explicit Initialization:** On
-- **Force Standard Mode:** On
-- **Cut After Printing:** On / Off
+* **Printer Width:** 504
+* **Printer Type:** Serial
+* **Endpoint**: ``COM3:57600_N81_0``
+  * On Windows: ``COM3`` needs to be changed to the COM port that the printer is registered, see **Notes**.
+* **Explicit Initialization:** On
+* **Force Standard Mode:** On
+* **Cut After Printing:** On / Off
 
 ### Notes
 
