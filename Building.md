@@ -48,8 +48,9 @@ cd ../
 ``%YOUR_BUILD_TAGS%`` should be a space separated list of optional features you want to enable.
 - ``ELECTRON``: Launch a dedicated window for the frontend
 - ``LIBUSB``: Enable direct usb printing via ``libusb-1.0``
-  - Requires ``libusb-1.0`` to be installed (``sudo apt-get install libusb-1.0-0-dev`` / ``brew install libusb``)
+  - Requires ``pkg-config` and ```libusb-1.0`` to be installed (``sudo apt-get install libusb-1.0-0-dev`` / ``brew install libusb``)
   - For windows check: https://github.com/google/gousb/issues/100
+  - To see if libusb is found before building check the result of ``pkg-config --cflags libusb-1.0``
 
 **Start `snd`:**
 ```
