@@ -18,6 +18,7 @@ If you search for importable content check out:
 If you want to learn about how the templating and data sources system works and how to create your own check out:
 
 - **Template Information:** https://github.com/BigJk/snd/wiki/Templates
+- **Data Source:** coming soon...
 
 # 💻 Dev
 
