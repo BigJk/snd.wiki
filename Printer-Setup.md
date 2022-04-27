@@ -6,6 +6,16 @@ Setup methods to get your printer up and running will be collected here. If you 
 
 If you don't want to install unsigned Chinese drivers there is a simple workaround that seems to work on most Chinese printer. It may also work with other ones.
 
+### Printer
+
+| Printer | Working |
+| ------------- | ------------- |
+| Zjiang ZJ-8330 Thermal Printer | ✅ |
+| BIXOLON SRP-350plusIII | ✅ |
+| Zjiang ZJ-5890K Thermal Printer | Not tested |
+
+## Instructions
+
 ### 1. Change the USB Device Driver
 
 You have to open the ``Device Manager`` and find the entry for your plugged in Printer. Try plugging it in and out to see what device it might be. If you found it:
@@ -50,6 +60,16 @@ The printer is now registered in Windows.
 # CUPS for Linux, Mac
 
 CUPS is preinstalled on Mac and a lot of Linux distros. You can use it to quickly add a printer. This was tested for common Chinese printer but might not work on other ones. It's still worth a try!
+
+### Printer
+
+| Printer | Working |
+| ------------- | ------------- |
+| Zjiang ZJ-8330 Thermal Printer | ✅ |
+| Zjiang ZJ-5890K Thermal Printer | ✅ |
+| BIXOLON SRP-350plusIII | not tested |
+
+## Instructions
 
 ### 1. Add Printer
 
