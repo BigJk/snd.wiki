@@ -5,7 +5,7 @@
 * **Printer Width:** 384
 * **Printer Type:**
   * **Raw USB Printing** Endpoint=``0416:5011:01``
-  * **Windows Direct** (Chinese driver needs to be installed!) Endpoint=``POS-58``
+  * **Windows Direct Printing** Select Printer Name
   * **CUPS** on Mac, Linux
 * **Explicit Initialization:** Off (or On when Direct USB Printing is used)
 * **Force Standard Mode:** Off
@@ -22,7 +22,7 @@ A lot of cheap 58mm printers you will find on Amazon and other shops are rebrand
 * **Printer Width:** 576
 * **Printer Type:**
   * **Raw USB Printing** Endpoint=``0416:5011:03``
-  * **Windows Direct** (Chinese driver needs to be installed!) Endpoint=``POS-80``
+  * **Windows Direct Printing** Select Printer Name
   * **CUPS** on Mac, Linux
 * **Explicit Initialization:** Off (or On when Raw USB Printing is used)
 * **Force Standard Mode:** On
