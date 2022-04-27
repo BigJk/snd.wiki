@@ -1,8 +1,12 @@
-# Windows Setup
+# Foreword
+
+Setup methods to get your printer up and running will be collected here. If you have problems with setting up a printer or can confirm that a method worked or doesn't work please visit our Discord. We are happy to help and will add new information you provide here and to the printer settings page.
+
+# Windows Generic Driver
 
 If you don't want to install unsigned Chinese drivers there is a simple workaround that seems to work on most Chinese printer. It may also work with other ones.
 
-## Change the USB Device Driver
+### 1. Change the USB Device Driver
 
 You have to open the ``Device Manager`` and find the entry for your plugged in Printer. Try plugging it in and out to see what device it might be. If you found it:
 
@@ -13,7 +17,7 @@ You have to open the ``Device Manager`` and find the entry for your plugged in P
 5. Manufacturer ``Microsoft`` and select ``USB Printing Support``
 6. Finish setup
 
-## Check the USB Device Number 
+### 2. Check the USB Device Number 
 
 Still in the ``Device Manager``
 
@@ -23,7 +27,7 @@ Still in the ``Device Manager``
 4. The ``Value`` should end with something like ``USB001``, ``USB002``, ... 
 5. Note that value
 
-## Add the Printer
+### 3. Add the Printer
 
 Open ``Printer & scanners`` windows settings:
 
@@ -37,7 +41,29 @@ Open ``Printer & scanners`` windows settings:
 
 The printer is now registered in Windows.
 
-## In Sales & Dungeons
+### 4. In Sales & Dungeons
+
+1. Go to the ``Devices`` page and look for the name of your printer and press the ``Use`` button.
+2. Go to the ``Settings`` page and set the correct ``Printer Width``. Check [Printer-Settings](https://github.com/BigJk/snd/wiki/Printer-Settings) for printing width.
+3. Disable ``Explicit Initialization`` and ``Force Standard Mode``
+
+# CUPS for Linux, Mac
+
+CUPS is preinstalled on Mac and a lot of Linux distros. You can use it to quickly add a printer. This was tested for common Chinese printer but might not work on other ones. It's still worth a try!
+
+### 1. Add Printer
+
+1. Enable the CUPS Web-Interface by running ``cupsctl WebInterface=yes`` in the terminal
+2. Visit http://localhost:631/admin/
+3. Use your user credentials to log in
+4. Press ``Add Printer``
+5. If your printer is plugged in it should be selectable under ``Local Printers``. Select it.
+6. Give it a ``Name`` and ``Description``
+7. For ``Make`` select ``Raw`` and ``Continue``
+8. For ``Model`` select ``Raw Queue (en)``
+9. Press ``Add Printer``
+
+### 2. In Sales & Dungeons
 
 1. Go to the ``Devices`` page and look for the name of your printer and press the ``Use`` button.
 2. Go to the ``Settings`` page and set the correct ``Printer Width``. Check [Printer-Settings](https://github.com/BigJk/snd/wiki/Printer-Settings) for printing width.
