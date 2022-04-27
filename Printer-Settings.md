@@ -1,4 +1,4 @@
-## [Zjiang ZJ-5890K Thermal Printer](http://www.zjiang.com/en/init.php/product/index?id=29)
+# [Zjiang ZJ-5890K Thermal Printer](http://www.zjiang.com/en/init.php/product/index?id=29)
 
 <img src="https://i.ebayimg.com/images/g/TCgAAOSwf9RcpFRR/s-l400.jpg" width="200">
 
@@ -11,11 +11,11 @@
 * **Force Standard Mode:** Off
 * **Cut After Printing:** Off
 
-### Notes
+## Notes
 
 A lot of cheap 58mm printers you will find on Amazon and other shops are rebranded versions of this Printer. If your printer looks the same or is a generic 58mm printer try the above settings.
 
-## [Zjiang ZJ-8330 Thermal Printer](http://www.zjiang.com/en/init.php/product/index?id=42)
+# [Zjiang ZJ-8330 Thermal Printer](http://www.zjiang.com/en/init.php/product/index?id=42)
 
 <img src="https://www.bdstall.com/asset/product-image/giant_65476.jpg" width="220">
 
@@ -28,7 +28,7 @@ A lot of cheap 58mm printers you will find on Amazon and other shops are rebrand
 * **Force Standard Mode:** On
 * **Cut After Printing:** On / Off
 
-## Metapace T-1
+# Metapace T-1
 
 <img src="https://kassen.net/images/product_images/original_images/Metapace_T-3.jpg" width="220">
 
@@ -42,7 +42,7 @@ A lot of cheap 58mm printers you will find on Amazon and other shops are rebrand
 * **Force Standard Mode:** On
 * **Cut After Printing:** On / Off
 
-### Notes
+## Notes
 
 A cheap **DE-9 RS232-to-USB**, **DB-25 to DE-9 Adapter** and **DE-9 Null-Modem** will be needed to connect this serial printer to your PC.
 
@@ -52,31 +52,27 @@ A cheap **DE-9 RS232-to-USB**, **DB-25 to DE-9 Adapter** and **DE-9 Null-Modem**
 - https://en.wikipedia.org/wiki/Serial_cable
 - https://en.wikipedia.org/wiki/Null_modem
 
-## [BIXOLON SRP-350plusIII](https://bixoloneu.com/product/srp-350plusiii/)
+# [BIXOLON SRP-350plusIII](https://bixoloneu.com/product/srp-350plusiii/)
 
 <img src="https://bixolon.com/_upload/product/1562848974545471.png" width="220">
 
 * **Printer Width:** 504
 * **Printer Type:** Serial
-* **Endpoint**: ``COM3:57600_N81_0``
-  * On Windows: ``COM3`` needs to be changed to the COM port that the printer is registered, see **Notes**.
+* **Printer Type:**
+  * **Windows Direct Printing:** Select Printer Name ([Setup](https://github.com/BigJk/snd/wiki/Printer-Setup#windows-generic-driver))
+  * **Serial:** Follow ``Serial Windows`` notes below
 * **Explicit Initialization:** On
 * **Force Standard Mode:** On
 * **Cut After Printing:** On / Off
 
-### Notes
+## Notes
 
-#### Windows
+### Instructions: Serial Windows
+
+**Attention:** **Windows Direct Printing** via the generic driver setup works on this printer, which means that this printer works without downloading any extra drivers. For completion sake the following instructions show how to use the BIXOLON COM 4 USB driver.
+
 1. Download ``Software_BXLVCOM4USB_Driver_V2.5.5_EN`` from https://bixolon.com/download_view.php?idx=23
 2. Install
 3. Attach Printer to PC
 4. Open the ``BIXOLON Virtual COM for USB Configuration Tool`` and assign the Printer a Port
-5. Use the ``Assigned Port`` in S&D
-
-#### Linux
-
-Not tested yet...
-
-#### Mac
-
-Not tested yet...
+5. Use the ``Assigned Port`` in S&D as Endpoint like ``COM3:57600_N81_0``
