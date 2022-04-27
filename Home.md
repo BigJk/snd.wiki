@@ -1,8 +1,26 @@
-Welcome to the Sales & Dungeons wiki!
+**Welcome to the Sales & Dungeons wiki!**
 
-# Index
+# 🖨️ Printer
+
+If you want to learn how to setup a printer or which settings a certain one needs check out:
+
+- **Printer Setup:** https://github.com/BigJk/snd/wiki/Printer-Setup
+- **Printer Settings:** https://github.com/BigJk/snd/wiki/Printer-Settings
+
+# 📦 Available Data Sources & Community Content
+
+If you search for importable content check out:
+
+- **Data Sources:** https://github.com/BigJk/snd/wiki/Data-Sources
+
+# 💎 Template & Data Source 
+
+If you want to learn about how the templating and data sources system works and how to create your own check out:
+
+- **Template Information:** https://github.com/BigJk/snd/wiki/Templates
+
+# 💻 Dev
+
+If you are a dev or want to build S&D yourself check:
 
 - **Building:** https://github.com/BigJk/snd/wiki/Building
-- **Data Sources:** https://github.com/BigJk/snd/wiki/Data-Sources
-- **Printer Settings:** https://github.com/BigJk/snd/wiki/Printer-Settings
-- **Template Information:** https://github.com/BigJk/snd/wiki/Templates
