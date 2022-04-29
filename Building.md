@@ -43,7 +43,8 @@ go mod tidy
 **Build `snd`:**
 ```
 cd ./cmd/app
-go build -o ./snd -tags="%YOUR_BUILD_TAGS%"
+go build -o ./../../snd -tags="%YOUR_BUILD_TAGS%"
+cd ../../
 ```
 
 ``%YOUR_BUILD_TAGS%`` should be a space separated list of optional features you want to enable.
