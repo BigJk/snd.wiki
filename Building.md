@@ -2,7 +2,7 @@
 
 To build this Project you will need `git`, `go` (>= 1.18) and if you want to build the frontend `node` and `npm`.
 
-# Linux & MacOSX
+# Building
 
 ## Git
 
@@ -77,6 +77,3 @@ npm run build
 ```
 
 If the frontend was successfully build the ``not found`` should be gone after a browser reload.
-
-# Windows
-(Instructions will be added here soon)
