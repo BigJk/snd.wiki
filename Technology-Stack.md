@@ -2,6 +2,7 @@
 - **Router:** https://echo.labstack.com/
 - **JS-to-Go RPC:** https://github.com/BigJk/nra
 - **Data Storage:** https://github.com/asdine/storm
+- **Electron Binding:** https://github.com/asticode/go-astilectron
 
 # Frontend
 - **Bundler:** https://vitejs.dev/
