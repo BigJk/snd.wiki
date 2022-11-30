@@ -63,16 +63,16 @@ A cheap **DE-9 RS232-to-USB**, **DB-25 to DE-9 Adapter** and **DE-9 Null-Modem**
   * **Serial:** Follow ``Serial Windows`` notes below
 * **Explicit Initialization:** On
 * **Force Standard Mode:** On
+
+# [RONGTA 80 mm](https://www.rongtatech.com/rp850-80mm-thermal-receipt-printer_p18.html)
+
+<img src="https://www.rongtatech.com/uploadfile/201811/30/5d4f87cac33b26491bc0070b6db0f4fa_medium.jpg" width="220">
+
+* **Printer Width:** 576
+* **Printer Type:**
+  * **Raw USB Printing:** Untested
+  * **Windows Direct Printing:** Untested ([Setup](https://github.com/BigJk/snd/wiki/Printer-Setup#windows-generic-driver))
+  * **CUPS:** Select Printer Name ([Setup](https://github.com/BigJk/snd/wiki/Printer-Setup#cups-for-linux-mac))
+* **Explicit Initialization:** Off
+* **Force Standard Mode:** Off
 * **Cut After Printing:** On / Off
-
-## Notes
-
-### Instructions: Serial Windows
-
-**Attention:** **Windows Direct Printing** via the generic driver setup works on this printer, which means that this printer works without downloading any extra drivers. For completion sake the following instructions show how to use the BIXOLON COM 4 USB driver.
-
-1. Download ``Software_BXLVCOM4USB_Driver_V2.5.5_EN`` from https://bixolon.com/download_view.php?idx=23
-2. Install
-3. Attach Printer to PC
-4. Open the ``BIXOLON Virtual COM for USB Configuration Tool`` and assign the Printer a Port
-5. Use the ``Assigned Port`` in S&D as Endpoint like ``COM3:57600_N81_0``
