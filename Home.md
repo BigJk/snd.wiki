@@ -24,5 +24,6 @@ If you want to learn about how the templating and data sources system works and 
 
 If you are a dev or want to build S&D yourself check:
 
+- **API Routes:** https://github.com/BigJk/snd/wiki/API-Routes
 - **Technology Stack:** https://github.com/BigJk/snd/wiki/Technology-Stack
 - **Building:** https://github.com/BigJk/snd/wiki/Building
