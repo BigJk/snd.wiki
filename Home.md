@@ -11,6 +11,7 @@ If you want to learn how to setup a printer or which settings a certain one need
 
 If you search for importable content check out:
 
+- **Workshop:** https://github.com/BigJk/snd/wiki/Workshop
 - **Data Sources:** https://github.com/BigJk/snd/wiki/Data-Sources
 
 # 💎 Template & Data Source 
