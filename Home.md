@@ -9,7 +9,7 @@ If you want to learn how to setup a printer or which settings a certain one need
 
 # 📦 Available Data Sources & Community Content
 
-If you search for importable content check out:
+If you search for importable content or want to publish your own content check out:
 
 - **Workshop:** https://github.com/BigJk/snd/wiki/Workshop
 - **Data Sources:** https://github.com/BigJk/snd/wiki/Data-Sources
