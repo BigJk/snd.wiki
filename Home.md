@@ -14,10 +14,11 @@ If you search for importable content or want to publish your own content check o
 - **Workshop:** https://github.com/BigJk/snd/wiki/Workshop
 - **Data Sources:** https://github.com/BigJk/snd/wiki/Data-Sources
 
-# 💎 Template & Data Source 
+# 💎 Template, Generators & Data Source 
 
 If you want to learn about how the templating and data sources system works and how to create your own check out:
 
+- **Import & Export:** https://github.com/BigJk/snd/wiki/Import-&-Export
 - **Templates:** https://github.com/BigJk/snd/wiki/Templates
 - **Generators**: coming soon...
 - **Data Source:** coming soon...
