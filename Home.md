@@ -20,7 +20,7 @@ If you want to learn about how the templating and data sources system works and 
 
 - **Import & Export:** https://github.com/BigJk/snd/wiki/Import-&-Export
 - **Templates:** https://github.com/BigJk/snd/wiki/Templates
-- **Generators**: coming soon...
+- **Generators**: https://github.com/BigJk/snd/wiki/Generators
 - **Data Source:** coming soon...
 
 # 💻 Dev
