@@ -76,13 +76,15 @@ Sales & Dungeons exposes a few API routes that can be used to fetch data and tri
 ]
 ```
 
-# ``(POST) /api/extern/print/template/:id``
+# ``(POST) /api/extern/print/:id``
+
+## Template
 
 - POST body should be a JSON encoded object containing the entry data
 - You can check the info button (top right) on any template to get the id
 - ``:id`` should be the template id (e.g. ``tmpl:Author+slug``)
 
-# ``(POST) /api/extern/print/generator/:id``
+## Generator
 
 - POST body should be a JSON encoded object containing the generator config
 - You can check the info button on any generator to get the id and the current config as JSON 
