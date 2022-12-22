@@ -53,7 +53,7 @@ in a template via the ``images`` variable.
 
 ----
 
-# Data Sources
+# Sources
 
 Data sources are collection of entries (data) that can be linked to templates.
 An example would be a list of Monsters or Magic Items. Any data source that you want to link
