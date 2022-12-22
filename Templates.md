@@ -1,5 +1,3 @@
-# Templates
-
 A template defines the look of a print-out and contains entries that can be printed.
 Templates are 'designed' in HTML and CSS and the data is inserted via a templating
 engine called [Nunjuks](https://mozilla.github.io/nunjucks/).
