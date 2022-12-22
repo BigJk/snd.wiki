@@ -21,8 +21,7 @@ If you are new to HTML, CSS and the likes a good starting point might be:
 In the following section a brief introduction to the tabs found in the template
 creation will be given:
 
-
-# Basic Information
+# Information
 
 Here basic information for the template, like a name and description that will be shown in
 the template list are set.
