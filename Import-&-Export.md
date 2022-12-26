@@ -4,6 +4,12 @@
 
 # Data Sources
 
+## Fight Club 5e XML Format
+
+You can import compedium xml files. Information about the files and how to get or build them can be found here:
+- https://github.com/kinkofer/FightClub5eXML
+- https://github.com/kinkofer/5eTtoFC5
+
 ## CSV
 
 - On the **Data Source** page you can import .csv files on the top right via the Import button
