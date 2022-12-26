@@ -53,7 +53,7 @@ If you enabled this option in the Information tab the entries of all the data so
 
 The config of a generator defines what kind of values a user can tweak. These are the values your generator template should respond to and are available in your template.
 
-- **Key**: Specifies the key for the value. This affects how you access the value in the template ``key_test`` can be accessed in template by ``{{ config.key_test }}``
+- **Key**: Specifies the key for the value. This affects how you access the value in the template. ``key_test`` can be accessed in template by ``{{ config.key_test }}``
 - **Name & Description**: What the user will be shown as name and description for this config option.
 - **Type**: What kind of input will be shown for the user. 
 - **Default Value**: The default value for this config
