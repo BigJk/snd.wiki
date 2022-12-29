@@ -2,7 +2,7 @@
 
 **This page is deprecated!**
 
-It's now possible to download this content from inside Sales & Dungeons via the **Workshop** Page!
+It's now possible to download this content and more from inside Sales & Dungeons via the **Workshop** Page!
 
 # Dungeons & Dragons 5e
 
