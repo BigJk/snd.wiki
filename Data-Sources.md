@@ -1,3 +1,9 @@
+# ⚠️ Attention
+
+**This page is deprecated!**
+
+It's now possible to download this content from inside Sales & Dungeons via the **Workshop** Page!
+
 # Dungeons & Dragons 5e
 
 [Homepage](https://dnd.wizards.com/)
