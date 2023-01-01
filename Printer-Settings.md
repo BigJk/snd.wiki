@@ -84,7 +84,20 @@ A cheap **DE-9 RS232-to-USB**, **DB-25 to DE-9 Adapter** and **DE-9 Null-Modem**
 * **Printer Width:** 576
 * **Printer Type:**
   * **Raw USB Printing:** Untested
-  * **Windows Direct Printing:** Untested ([Setup](https://github.com/BigJk/snd/wiki/Printer-Setup#windows-generic-driver))
+  * **Windows Direct Printing:** Tested ([Setup](https://github.com/BigJk/snd/wiki/Printer-Setup#windows-generic-driver))
+  * **CUPS:** Untested ([Setup](https://github.com/BigJk/snd/wiki/Printer-Setup#cups-for-linux-mac))
+* **Explicit Initialization:** Off
+* **Force Standard Mode:** Off
+* **Cut After Printing:** On / Off
+
+# MUNBYN IMP001 58 mm
+
+<img src="https://i.imgur.com/lKK3m0k.png" width="220">
+
+* **Printer Width:** 384
+* **Printer Type:**
+  * **Raw USB Printing:** Untested
+  * **Windows Direct Printing:** Tested ([Setup](https://github.com/BigJk/snd/wiki/Printer-Setup#windows-generic-driver))
   * **CUPS:** Untested ([Setup](https://github.com/BigJk/snd/wiki/Printer-Setup#cups-for-linux-mac))
 * **Explicit Initialization:** Off
 * **Force Standard Mode:** Off
