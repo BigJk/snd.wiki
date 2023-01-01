@@ -9,6 +9,8 @@ Setup methods to get your printer up and running will be collected here. If you 
 | Zjiang ZJ-8330 Thermal Printer | ✅ | ✅ |
 | Zjiang ZJ-5890K Thermal Printer | Not tested | ✅ |
 | BIXOLON SRP-350plusIII | ✅ | Not tested |
+| MUNBYN ITPP047 80 mm | ✅ | Not tested |
+| MUNBYN IMP001 58mm | ✅ | Not tested |
 
 # Windows Generic Driver
 
