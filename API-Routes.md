@@ -89,3 +89,9 @@ Sales & Dungeons exposes a few API routes that can be used to fetch data and tri
 - POST body should be a JSON encoded object containing the generator config
 - You can check the info button on any generator to get the id and the current config as JSON 
 - ``:id`` should be the template id (e.g. ``gen:Author+slug``)
+
+# ``(POST) /api/extern/print_raw``
+
+- POST body should contain ESC/POS commands as bytes
+- Commands will be sent to the configured printer
+- This is used by the `Remote S&D Printing` to send prints to different S&D instances
