@@ -1,3 +1,9 @@
+## I'm getting a Trojan warning on Windows, what's going on?
+
+This is a false positive triggered by a library that S&D uses. In newer versions of S&D the related component was disabled and trojan warnings should not occur anymore.
+
+- More info: https://github.com/BigJk/snd/issues/28
+
 ## I'm getting 'RAW USB Printing' errors, what to do?
 
 If you get errors like ``Error: printer wasn't able to print: libusb: bad access [code -3]`` or ``Error: printer wasn't able to print: not supported [code -12]`` this can be related to other drivers interfering or S&D not having enough privilege's. You can try:
