@@ -11,3 +11,7 @@ If you get errors like ``Error: printer wasn't able to print: libusb: bad access
 - Running S&D as Admin (Windows) or ``sudo`` (Mac, Linux)
 - Switching the USB port and re-selecting it on the Device page
 - Try using Direct Printing (Windows) or CUPS (Mac, Linux)
+
+## Getting strange libusb errors, what to do?
+
+If you get errors like ``handle_events: error: libusb: interrupted [code -10]`` and don't need 'Raw USB Printing' try downloading the ``gui`` instead of ``gui-usb`` version of S&D.
