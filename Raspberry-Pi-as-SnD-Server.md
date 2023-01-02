@@ -1,4 +1,6 @@
-# Attention: Outdated!
+# ⚠️ Outdated!
+
+Just download one of the [pre-build releases](https://github.com/BigJk/snd/releases) for the Raspberry Pi (e.g. ``snd_linux_arm6_headless_rpi``, ``snd_linux_arm7_headless_rpi``) and run that.
 
 ## Using a Raspberry Pi as SnD Server with attached printer
 There are two main reasons why you might want to connect the printer to a
