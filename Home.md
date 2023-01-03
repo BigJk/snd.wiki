@@ -1,5 +1,9 @@
 **Welcome to the Sales & Dungeons wiki!**
 
+# ℹ️ General Information
+
+- **FAQ:** https://github.com/BigJk/snd/wiki/FAQ
+
 # 🖨️ Printer
 
 If you want to learn how to setup a printer or which settings a certain one needs check out:
