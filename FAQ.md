@@ -1,3 +1,10 @@
+## My printer isn't printing the full paper width, what to do?
+
+The default printing width in S&D is set for 58mm printers. Just go to the settings and increase the printer width. See [printer settings](https://github.com/BigJk/snd/wiki/Printer-Settings) for common values. Rule of thumb is:
+- 58mm: 384
+- 80mm: 504 - 576
+
+
 ## I'm getting a Trojan warning on Windows, what's going on?
 
 This is a false positive triggered by a library that S&D uses. In newer versions of S&D the related component was disabled and trojan warnings should not occur anymore.
