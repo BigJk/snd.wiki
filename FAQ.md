@@ -4,6 +4,9 @@ The default printing width in S&D is set for 58mm printers. Just go to the setti
 - 58mm: 384
 - 80mm: 504 - 576
 
+## My printer is randomly stopping half way through printing, what to do?
+
+Try enabling **Explicit Initialization** and **Force Standard Mode** in the Settings and **unplugging** (not just using the on/off switch) your printer for a few seconds.
 
 ## I'm getting a Trojan warning on Windows, what's going on?
 
