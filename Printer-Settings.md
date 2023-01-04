@@ -73,8 +73,8 @@ A cheap **DE-9 RS232-to-USB**, **DB-25 to DE-9 Adapter** and **DE-9 Null-Modem**
   * **Raw USB Printing:** Untested
   * **Windows Direct Printing:** Untested ([Setup](https://github.com/BigJk/snd/wiki/Printer-Setup#windows-generic-driver))
   * **CUPS:** Select Printer Name ([Setup](https://github.com/BigJk/snd/wiki/Printer-Setup#cups-for-linux-mac))
-* **Explicit Initialization:** Off
-* **Force Standard Mode:** Off
+* **Explicit Initialization:** Off / On (on Windows)
+* **Force Standard Mode:** Off / On (on Windows)
 * **Cut After Printing:** On / Off
 
 # [MUNBYN ITPP047 80 mm](https://ca.munbyn.com/products/munbyn-itpp047-wifi-thermal-printer)
