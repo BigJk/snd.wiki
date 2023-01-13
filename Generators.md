@@ -70,6 +70,8 @@ Here you can change the test config for the template preview to see if everythin
 
 Just like a Template a Generator also contains a Print Template that specifies what should be printed. With generators the template will most likely contain more complex logic and javascript than your typical Template.
 
+See [Nunjucks Filter & Extension](https://github.com/BigJk/snd/wiki/Nunjucks-Filter-&-Extensions) for more info on additional filters and extensions available in Sales & Dungeons.
+
 ## Random 
 
 ### Seed
