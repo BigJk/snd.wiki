@@ -25,6 +25,7 @@ If you want to learn about how the templating and data sources system works and 
 - **Import & Export:** https://github.com/BigJk/snd/wiki/Import-&-Export
 - **Templates:** https://github.com/BigJk/snd/wiki/Templates
 - **Generators**: https://github.com/BigJk/snd/wiki/Generators
+- **Nunjucks Filter & Extensions**: https://github.com/BigJk/snd/wiki/Nunjucks-Filter-&-Extensions
 - **Data Source:** coming soon...
 
 # 💻 Dev
