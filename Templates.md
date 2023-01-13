@@ -163,6 +163,8 @@ A template contains two nunjucks templates. One that defines how the print-out s
 called the **Print Template** and one called **List Template** that defines additional information that should
 be shown under each entry in the template entry list.
 
+See [Nunjucks Filter & Extension](https://github.com/BigJk/snd/wiki/Nunjucks-Filter-&-Extensions) for more info on additional filters and extensions available in Sales & Dungeons.
+
 ## Hotkeys
 
 In the template editors following hotkeys are available:
