@@ -8,6 +8,10 @@ The default printing width in S&D is set for 58mm printers. Just go to the setti
 
 Try enabling **Explicit Initialization** and / or **Force Standard Mode** in the settings and **unplugging** (not just using the on/off switch) your printer for a few seconds until all LEDs are out between changing the settings.
 
+### Windows: Multiple Devices
+
+It was reported that in some cases a printer might be registered twice in the Device Manager. Removing the device should fix problems.
+
 ## I'm getting a Trojan warning on Windows, what's going on?
 
 This is a false positive triggered by a library that S&D uses. In newer versions of S&D the related component was disabled and trojan warnings should not occur anymore.
