@@ -102,3 +102,18 @@ A cheap **DE-9 RS232-to-USB**, **DB-25 to DE-9 Adapter** and **DE-9 Null-Modem**
 * **Explicit Initialization:** Off
 * **Force Standard Mode:** Off
 * **Cut After Printing:** On / Off
+
+# TSP100 Star Printer
+
+<img src="https://user-images.githubusercontent.com/1621820/217278539-a79abed5-df6f-41b8-81c0-83a18874da17.png" width="200">
+
+* **Printer Width:** 509 (3 inch paper), 360 (2 inch paper)
+* **Printer Type:**
+  * **Windows Direct Printing:** Select Printer Name (More info below)
+* **Explicit Initialization:** Off
+* **Force Standard Mode:** Off
+* **Cut After Printing:** On
+
+## Notes
+
+**Only Windows Driver Available**. You need to download and install the [driver](https://starmicronics.com/support/download/tsp100-futureprnt-software-lite/) and follow the following [guide](https://starmicronics.com/help-center/knowledge-base/configure-tsp100-series-printers-esc-pos-mode/) to enable ESC/POS mode.
