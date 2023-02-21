@@ -12,6 +12,10 @@ Try enabling **Explicit Initialization** and / or **Force Standard Mode** in the
 
 It was reported that in some cases a printer might be registered twice in the Device Manager. Removing the device should fix problems.
 
+## My printer is only printing gibberish characters, what to do?
+
+Try enabling image chunking in the settings with a value of 200 or 100. If that doesn't fix it try the steps in the question before.
+
 ## I'm getting a Trojan warning on Windows, what's going on?
 
 This is a false positive triggered by a library that S&D uses. In newer versions of S&D the related component was disabled and trojan warnings should not occur anymore.
