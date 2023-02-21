@@ -117,3 +117,16 @@ A cheap **DE-9 RS232-to-USB**, **DB-25 to DE-9 Adapter** and **DE-9 Null-Modem**
 ## Notes
 
 **Only Windows Driver Available**. You need to download and install the [driver](https://starmicronics.com/support/download/tsp100-futureprnt-software-lite/) and follow the following [guide](https://starmicronics.com/help-center/knowledge-base/configure-tsp100-series-printers-esc-pos-mode/) to enable ESC/POS mode.
+
+# GOOJPRT MTP-3F 80mm
+
+<img src="https://user-images.githubusercontent.com/1621820/220469834-7b81f71c-210d-4f91-9305-906d41334d45.png" width="200">
+
+* **Printer Width:** 576
+* **Printer Type:**
+  * **Raw USB Printing:** Untested
+  * **Windows Direct Printing:** Unknown
+  * **CUPS:** Untested
+* **Explicit Initialization:** Unknown
+* **Force Standard Mode:** Unknown
+* **Cut After Printing:** On / Off
