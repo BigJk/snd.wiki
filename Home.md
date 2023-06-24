@@ -1,4 +1,6 @@
-**Welcome to the Sales & Dungeons wiki!**
+# Attention: Wiki moved to the official website: https://sales-and-dungeons.app/docs/intro
+
+---
 
 # ℹ️ General Information
 
