@@ -1,4 +1,4 @@
-# Attention: Wiki moved to the official website: https://sales-and-dungeons.app/docs/intro
+# Attention: Wiki moved to the official website: [sales-and-dungeons.app](https://sales-and-dungeons.app/)
 
 ---
 
